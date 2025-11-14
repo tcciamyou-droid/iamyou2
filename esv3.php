@@ -1356,7 +1356,7 @@ if (isset($_SESSION["nomeusuario"])){
                             
                             <h4 class="font-semibold mb-3 flex items-center">🌱 Caminhos para Recuperação:</h4>
                             <ul class="list-disc list-inside mb-4 space-y-2">
-                                <li>💬 Psicoterapia (especialmente TCC)</li>
+                                <li>💬 Psicoterapia </li>
                                 <li>💊 Medicação quando indicada por profissional</li>
                                 <li>🏃‍♂️ Exercícios físicos regulares</li>
                                 <li>👥 Apoio social e familiar</li>
@@ -1555,5 +1555,22 @@ document.addEventListener("click", (e) => {
 
 
     </script>
-<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'969e1d2966f780fe',t:'MTc1NDMxMTEyOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'969e1d2966f780fe',t:'MTc1NDMxMTEyOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+<!-- INÍCIO: VLibras Widget -->
+<div vw class="enabled">
+  <div vw-access-button class="active"></div>
+  <div vw-plugin-wrapper>
+    <div class="vw-plugin-top-wrapper"></div>
+  </div>
+</div>
+
+<!-- Script oficial do VLibras -->
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+  // Inicializa o Widget apontando para a base do app VLibras
+  new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+<!-- FIM: VLibras Widget -->
+
+</body>
 </html>

@@ -1,0 +1,516 @@
+  <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categoria de Podcasts</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        .podcast-card {
+            transition: all 0.3s ease;
+        }
+        
+        .podcast-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .play-button {
+            transition: all 0.3s ease;
+        }
+        
+        .play-button:hover {
+            transform: scale(1.1);
+        }
+        
+        .category-filter {
+            transition: all 0.3s ease;
+        }
+        
+        .category-filter.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-purple-50 to-indigo-100 min-h-full">
+    <div class="container mx-auto px-4 py-8">
+        <!-- Header -->
+        <div class="text-center mb-12">
+            <h1 class="text-4xl font-bold text-gray-800 mb-4">🧠 Podcasts</h1>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto">Conteúdos especializados para cuidar da sua mente e bem-estar emocional</p>
+        </div>
+
+        <!-- Filtros de Categoria -->
+        <div class="flex flex-wrap justify-center gap-3 mb-8">
+            <button class="category-filter active px-6 py-2 rounded-full bg-white text-gray-700 font-medium shadow-md hover:shadow-lg" data-category="todos">
+                Todos
+            </button>
+            <a href="https://www.vittude.com/blog/ansiedade/" target="_blank" rel="noopener noreferrer" class="category-filter px-6 py-2 rounded-full bg-white text-gray-700 font-medium shadow-md hover:shadow-lg no-underline" data-category="ansiedade">
+                😰 Ansiedade
+            </a>
+            <a href="https://www.cvv.org.br" target="_blank" rel="noopener noreferrer" class="category-filter px-6 py-2 rounded-full bg-white text-gray-700 font-medium shadow-md hover:shadow-lg no-underline" data-category="depressao">
+                💙 Depressão
+            </a>
+            <a href="https://www.psicologiasdobrasil.com.br/autoestima" target="_blank" rel="noopener noreferrer" class="category-filter px-6 py-2 rounded-full bg-white text-gray-700 font-medium shadow-md hover:shadow-lg no-underline" data-category="autoestima">
+                ✨ Autoestima
+            </a>
+            <a href="https://www.mindfulnessbrasil.com" target="_blank" rel="noopener noreferrer" class="category-filter px-6 py-2 rounded-full bg-white text-gray-700 font-medium shadow-md hover:shadow-lg no-underline" data-category="mindfulness">
+                🧘 Mindfulness
+            </a>
+
+        </div>
+
+        <!-- Grid de Podcasts -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="podcastGrid">
+            <!-- Podcast Card 1 -->
+            <div class="podcast-card bg-white rounded-xl shadow-lg overflow-hidden" data-category="ansiedade">
+                <div class="bg-gradient-to-r from-blue-400 to-cyan-500 h-48 flex items-center justify-center">
+                    <div class="text-white text-6xl">🧠</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Psicologia Para Todos</h3>
+                    <p class="text-gray-600 mb-4">Dicas práticas de psicologia para ansiedade e saúde mental</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">120+ episódios</span>
+                        <button class="play-button bg-blue-500 hover:bg-blue-600 text-white p-3 rounded-full" data-podcast="psicologia-todos">
+                            ▶️
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Podcast Card 2 -->
+            <div class="podcast-card bg-white rounded-xl shadow-lg overflow-hidden" data-category="depressao">
+                <div class="bg-gradient-to-r from-indigo-500 to-blue-600 h-48 flex items-center justify-center">
+                    <div class="text-white text-6xl">💙</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Mente Sã</h3>
+                    <p class="text-gray-600 mb-4">Conversas sobre depressão, bipolaridade e transtornos mentais</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">85+ episódios</span>
+                        <button class="coming-soon-button bg-gray-400 text-white px-4 py-2 rounded-full text-sm font-medium cursor-not-allowed" disabled>
+                            🔜 Em Breve
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Podcast Card 3 -->
+            <div class="podcast-card bg-white rounded-xl shadow-lg overflow-hidden" data-category="autoestima">
+                <div class="bg-gradient-to-r from-pink-400 to-rose-500 h-48 flex items-center justify-center">
+                    <div class="text-white text-6xl">✨</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Papo de Psicóloga</h3>
+                    <p class="text-gray-600 mb-4">Autoestima, relacionamentos e desenvolvimento pessoal</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">95+ episódios</span>
+                        <button class="coming-soon-button bg-gray-400 text-white px-4 py-2 rounded-full text-sm font-medium cursor-not-allowed" disabled>
+                            🔜 Em Breve
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Podcast Card 4 -->
+            <div class="podcast-card bg-white rounded-xl shadow-lg overflow-hidden" data-category="mindfulness">
+                <div class="bg-gradient-to-r from-green-400 to-emerald-500 h-48 flex items-center justify-center">
+                    <div class="text-white text-6xl">🧘‍♀️</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Medita Aí</h3>
+                    <p class="text-gray-600 mb-4">Meditações guiadas e práticas de mindfulness diárias</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">60+ episódios</span>
+                        <button class="coming-soon-button bg-gray-400 text-white px-4 py-2 rounded-full text-sm font-medium cursor-not-allowed" disabled>
+                            🔜 Em Breve
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Podcast Card 5 -->
+            <div class="podcast-card bg-white rounded-xl shadow-lg overflow-hidden" data-category="ansiedade">
+                <div class="bg-gradient-to-r from-teal-400 to-cyan-500 h-48 flex items-center justify-center">
+                    <div class="text-white text-6xl">🌱</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Terapia Para Todos</h3>
+                    <p class="text-gray-600 mb-4">Desmistificando a terapia e falando sobre ansiedade</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">110+ episódios</span>
+                        <button class="coming-soon-button bg-gray-400 text-white px-4 py-2 rounded-full text-sm font-medium cursor-not-allowed" disabled>
+                            🔜 Em Breve
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Podcast Card 6 -->
+            <div class="podcast-card bg-white rounded-xl shadow-lg overflow-hidden" data-category="autoestima">
+                <div class="bg-gradient-to-r from-orange-400 to-amber-500 h-48 flex items-center justify-center">
+                    <div class="text-white text-6xl">🌟</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Reflexões Diárias</h3>
+                    <p class="text-gray-600 mb-4">Momentos de reflexão sobre vida, propósito e crescimento</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">200+ episódios</span>
+                        <button class="coming-soon-button bg-gray-400 text-white px-4 py-2 rounded-full text-sm font-medium cursor-not-allowed" disabled>
+                            🔜 Em Breve
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Podcast Card 7 -->
+            <div class="podcast-card bg-white rounded-xl shadow-lg overflow-hidden" data-category="mindfulness">
+                <div class="bg-gradient-to-r from-slate-400 to-gray-500 h-48 flex items-center justify-center">
+                    <div class="text-white text-6xl">🕯️</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Zen Cast</h3>
+                    <p class="text-gray-600 mb-4">Práticas contemplativas e momentos de paz interior</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">75+ episódios</span>
+                        <button class="coming-soon-button bg-gray-400 text-white px-4 py-2 rounded-full text-sm font-medium cursor-not-allowed" disabled>
+                            🔜 Em Breve
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Podcast Card 8 -->
+            <div class="podcast-card bg-white rounded-xl shadow-lg overflow-hidden" data-category="depressao">
+                <div class="bg-gradient-to-r from-purple-500 to-indigo-600 h-48 flex items-center justify-center">
+                    <div class="text-white text-6xl">🌈</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Saúde Mental Brasil</h3>
+                    <p class="text-gray-600 mb-4">Especialistas falam sobre depressão e bem-estar emocional</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">150+ episódios</span>
+                        <button class="coming-soon-button bg-gray-400 text-white px-4 py-2 rounded-full text-sm font-medium cursor-not-allowed" disabled>
+                            🔜 Em Breve
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botão Adicionar Podcast -->
+        <div class="text-center mt-12">
+            <button id="addPodcastBtn" class="bg-gradient-to-r from-purple-500 to-indigo-600 hover:from-purple-600 hover:to-indigo-700 text-white px-8 py-4 rounded-full font-semibold text-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105">
+                ➕ Adicionar Novo Podcast
+            </button>
+        </div>
+    </div>
+
+    <!-- Modal para Adicionar Podcast -->
+    <div id="addPodcastModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+        <div class="bg-white rounded-xl p-8 max-w-md w-full mx-4 transform transition-all duration-300">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6">Adicionar Novo Podcast</h2>
+            <form id="addPodcastForm">
+                <div class="mb-4">
+                    <label class="block text-gray-700 font-medium mb-2">Nome do Podcast</label>
+                    <input type="text" id="podcastName" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" placeholder="Digite o nome do podcast" required>
+                </div>
+                <div class="mb-4">
+                    <label class="block text-gray-700 font-medium mb-2">Descrição</label>
+                    <textarea id="podcastDescription" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" rows="3" placeholder="Descreva o podcast" required></textarea>
+                </div>
+                <div class="mb-6">
+                    <label class="block text-gray-700 font-medium mb-2">Categoria</label>
+                    <select id="podcastCategory" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent" required>
+                        <option value="">Selecione uma categoria</option>
+                        <option value="ansiedade">😰 Ansiedade</option>
+                        <option value="depressao">💙 Depressão</option>
+                        <option value="autoestima">✨ Autoestima</option>
+                        <option value="mindfulness">🧘 Mindfulness</option>
+
+                    </select>
+                </div>
+                <div class="flex gap-4">
+                    <button type="button" id="cancelBtn" class="flex-1 px-4 py-2 border border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 transition-colors">
+                        Cancelar
+                    </button>
+                    <button type="submit" class="flex-1 px-4 py-2 bg-purple-500 hover:bg-purple-600 text-white rounded-lg transition-colors">
+                        Adicionar
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Elementos do DOM
+        const categoryFilters = document.querySelectorAll('.category-filter');
+        const podcastGrid = document.getElementById('podcastGrid');
+        const addPodcastBtn = document.getElementById('addPodcastBtn');
+        const addPodcastModal = document.getElementById('addPodcastModal');
+        const addPodcastForm = document.getElementById('addPodcastForm');
+        const cancelBtn = document.getElementById('cancelBtn');
+
+        // Ícones para categorias
+        const categoryIcons = {
+            ansiedade: '🌊',
+            depressao: '🌅',
+            autoestima: '💎',
+            mindfulness: '🧘‍♀️'
+        };
+
+        // Cores para categorias
+        const categoryColors = {
+            ansiedade: 'from-blue-400 to-cyan-500',
+            depressao: 'from-indigo-500 to-blue-600',
+            autoestima: 'from-pink-400 to-rose-500',
+            mindfulness: 'from-green-400 to-emerald-500'
+        };
+
+        // Filtrar podcasts por categoria
+        categoryFilters.forEach(filter => {
+            filter.addEventListener('click', (e) => {
+                // Se for um link (não o botão "Todos"), permitir navegação
+                if (filter.tagName === 'A' && filter.dataset.category !== 'todos') {
+                    // O link abrirá em nova aba automaticamente
+                    return;
+                }
+                
+                // Prevenir navegação apenas para o botão "Todos"
+                if (filter.tagName === 'BUTTON') {
+                    e.preventDefault();
+                }
+                
+                // Remover classe active de todos os filtros
+                categoryFilters.forEach(f => f.classList.remove('active'));
+                // Adicionar classe active ao filtro clicado
+                filter.classList.add('active');
+
+                const category = filter.dataset.category;
+                const podcastCards = document.querySelectorAll('.podcast-card');
+
+                podcastCards.forEach(card => {
+                    if (category === 'todos' || card.dataset.category === category) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Abrir modal
+        addPodcastBtn.addEventListener('click', () => {
+            addPodcastModal.classList.remove('hidden');
+            addPodcastModal.classList.add('flex');
+        });
+
+        // Fechar modal
+        cancelBtn.addEventListener('click', () => {
+            addPodcastModal.classList.add('hidden');
+            addPodcastModal.classList.remove('flex');
+            addPodcastForm.reset();
+        });
+
+        // Fechar modal clicando fora
+        addPodcastModal.addEventListener('click', (e) => {
+            if (e.target === addPodcastModal) {
+                addPodcastModal.classList.add('hidden');
+                addPodcastModal.classList.remove('flex');
+                addPodcastForm.reset();
+            }
+        });
+
+        // Adicionar novo podcast
+        addPodcastForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById('podcastName').value;
+            const description = document.getElementById('podcastDescription').value;
+            const category = document.getElementById('podcastCategory').value;
+
+            // Criar novo card de podcast
+            const newPodcastCard = document.createElement('div');
+            newPodcastCard.className = 'podcast-card bg-white rounded-xl shadow-lg overflow-hidden';
+            newPodcastCard.dataset.category = category;
+
+            const icon = categoryIcons[category] || '🎧';
+            const colorClass = categoryColors[category] || 'from-gray-500 to-gray-600';
+
+            newPodcastCard.innerHTML = `
+                <div class="bg-gradient-to-r ${colorClass} h-48 flex items-center justify-center">
+                    <div class="text-white text-6xl">${icon}</div>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">${name}</h3>
+                    <p class="text-gray-600 mb-4">${description}</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-gray-500">0 episódios</span>
+                        <button class="play-button bg-purple-500 hover:bg-purple-600 text-white p-3 rounded-full">
+                            ▶️
+                        </button>
+                    </div>
+                </div>
+            `;
+
+            // Adicionar ao grid
+            podcastGrid.appendChild(newPodcastCard);
+
+            // Adicionar listener ao novo botão de play
+            const newPlayButton = newPodcastCard.querySelector('.play-button');
+            newPlayButton.addEventListener('click', (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                
+                const podcastCard = newPlayButton.closest('.podcast-card');
+                const podcastName = podcastCard.querySelector('h3').textContent;
+                const podcastUrl = newPlayButton.dataset.url;
+                
+                if (podcastUrl) {
+                    // Abrir podcast real em nova aba
+                    window.open(podcastUrl, '_blank', 'noopener,noreferrer');
+                    showNotification(`🎧 Abrindo: ${podcastName}`, 'success');
+                } else {
+                    showNotification(`❌ Link não disponível para: ${podcastName}`, 'warning');
+                }
+            });
+
+            // Fechar modal e limpar formulário
+            addPodcastModal.classList.add('hidden');
+            addPodcastModal.classList.remove('flex');
+            addPodcastForm.reset();
+
+            // Mostrar mensagem de sucesso
+            alert('Podcast adicionado com sucesso! 🎉');
+        });
+
+        // Adicionar funcionalidade aos botões de play
+        function addPlayButtonListeners() {
+            const playButtons = document.querySelectorAll('.play-button');
+            playButtons.forEach(button => {
+                button.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const podcastCard = button.closest('.podcast-card');
+                    const podcastName = podcastCard.querySelector('h3').textContent;
+                    const podcastUrl = button.dataset.url;
+                    const podcastId = button.dataset.podcast;
+                    
+                    // Se for o primeiro podcast (Psicologia Para Todos), simular reprodução
+                    if (podcastId === 'psicologia-todos') {
+                        simulatePodcastPlayback(podcastName, button);
+                    } else if (podcastUrl) {
+                        // Abrir podcast real em nova aba
+                        window.open(podcastUrl, '_blank', 'noopener,noreferrer');
+                        showNotification(`🎧 Abrindo: ${podcastName}`, 'success');
+                    } else {
+                        showNotification(`❌ Link não disponível para: ${podcastName}`, 'warning');
+                    }
+                });
+            });
+        }
+
+        // Simular reprodução do podcast
+        function simulatePodcastPlayback(podcastName, button) {
+            // Mudar botão para pause
+            button.innerHTML = '⏸️';
+            button.classList.add('playing');
+            
+            showNotification(`🎧 Reproduzindo: ${podcastName}`, 'success');
+            
+            // Simular progresso da reprodução
+            let progress = 0;
+            const progressInterval = setInterval(() => {
+                progress += 1;
+                
+                // Mostrar progresso a cada 10 segundos
+                if (progress % 10 === 0) {
+                    const minutes = Math.floor(progress / 60);
+                    const seconds = progress % 60;
+                    showNotification(`⏱️ ${minutes}:${seconds.toString().padStart(2, '0')} - ${podcastName}`, 'info');
+                }
+                
+                // Parar após 30 segundos (simulação)
+                if (progress >= 30) {
+                    clearInterval(progressInterval);
+                    button.innerHTML = '▶️';
+                    button.classList.remove('playing');
+                    showNotification(`✅ Reprodução finalizada - ${podcastName}`, 'success');
+                }
+            }, 1000);
+            
+            // Permitir pausar clicando novamente
+            const pauseHandler = (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                
+                if (button.classList.contains('playing')) {
+                    clearInterval(progressInterval);
+                    button.innerHTML = '▶️';
+                    button.classList.remove('playing');
+                    showNotification(`⏸️ Pausado - ${podcastName}`, 'info');
+                    button.removeEventListener('click', pauseHandler);
+                    
+                    // Reativar o listener original
+                    setTimeout(() => {
+                        addPlayButtonListeners();
+                    }, 100);
+                }
+            };
+            
+            // Substituir temporariamente o listener
+            button.removeEventListener('click', arguments.callee);
+            button.addEventListener('click', pauseHandler);
+        }
+
+        // Função para mostrar notificações elegantes
+        function showNotification(message, type = 'info') {
+            // Remover notificação anterior se existir
+            const existingNotification = document.querySelector('.podcast-notification');
+            if (existingNotification) {
+                existingNotification.remove();
+            }
+
+            const notification = document.createElement('div');
+            notification.className = `podcast-notification fixed top-4 right-4 px-6 py-3 rounded-lg shadow-lg z-50 transform transition-all duration-300 translate-x-full`;
+            
+            const colors = {
+                success: 'bg-green-500 text-white',
+                info: 'bg-blue-500 text-white',
+                warning: 'bg-yellow-500 text-white'
+            };
+            
+            notification.className += ` ${colors[type] || colors.info}`;
+            notification.textContent = message;
+            
+            document.body.appendChild(notification);
+            
+            // Animar entrada
+            setTimeout(() => {
+                notification.classList.remove('translate-x-full');
+            }, 100);
+            
+            // Remover após 3 segundos
+            setTimeout(() => {
+                notification.classList.add('translate-x-full');
+                setTimeout(() => {
+                    if (notification.parentNode) {
+                        notification.remove();
+                    }
+                }, 300);
+            }, 3000);
+        }
+
+        // Inicializar listeners dos botões existentes
+        addPlayButtonListeners();
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98e1234c77d6f1db',t:'MTc2MDM4MjYzNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+

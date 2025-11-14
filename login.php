@@ -22,6 +22,7 @@ if ($result->num_rows > 0) {
   while($row = $result->fetch_assoc()) {
     echo "id: " . $row["id"]. " - Name: " . $row["nome"]. " " . $row["email"]. "<br>";
     $_SESSION["nomeusuario"]=$row["nome"];
+    $_SESSION["idusuario"]=$row["id"];
     header('Location:esv3.php');
 
   }

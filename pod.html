@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Categoria de Podcasts</title>
+    <title> PodPeople</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         body {
@@ -36,174 +36,12 @@
             color: white;
         }
     </style>
-    <nav class="bg-white/50 backdrop-blur-md shadow-lg sticky top-0 z-50">
-        <div class="max-w-5xl mx-auto px-2 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-16">
-                <div class="flex items-center">
-                    <div class="flex-shrink-0 flex items-center">
-                        <div class= rounded-xl flex items-center justify-center mr-3 pulse-gentle>
-                            <div class="w-10 h-10 flex items-center justify-center mr-3 pulse-gentle" aria-label="Logo MindWell">
-                                <!-- Borboleta lavanda realista, adaptada ao tamanho da logo -->
-                                <svg width="36" height="30" viewBox="0 0 140 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                  <!-- Cabeça -->
-                                  <ellipse cx="70" cy="35" rx="3" ry="4" fill="url(#headGradient)"/>
-                                  <circle cx="68" cy="33" r="0.8" fill="#1F2937" opacity="0.8"/>
-                                  <circle cx="72" cy="33" r="0.8" fill="#1F2937" opacity="0.8"/>
-                  
-                                  <!-- Tórax -->
-                                  <ellipse cx="70" cy="45" rx="2.5" ry="8" fill="url(#thoraxGradient)"/>
-                  
-                                  <!-- Abdômen -->
-                                  <ellipse cx="70" cy="65" rx="2" ry="18" fill="url(#abdomenGradient)"/>
-                  
-                                  <!-- Antenas -->
-                                  <path d="M67,32 Q62,25 58,18" stroke="#374151" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-                                  <path d="M73,32 Q78,25 82,18" stroke="#374151" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-                                  <ellipse cx="58" cy="18" rx="1.5" ry="2" fill="#8B5CF6"/>
-                                  <ellipse cx="82" cy="18" rx="1.5" ry="2" fill="#8B5CF6"/>
-                  
-                                  <!-- Asa superior esquerda -->
-                                  <path d="M67,42 Q35,15 15,25 Q8,35 12,55 Q18,75 45,70 Q60,65 67,50 Z" fill="url(#leftUpperWing)" stroke="#7C3AED" stroke-width="0.8" opacity="0.95"/>
-                                  <!-- Asa inferior esquerda -->
-                                  <path d="M67,52 Q45,48 35,65 Q32,75 38,85 Q45,90 55,85 Q65,78 67,65 Z" fill="url(#leftLowerWing)" stroke="#7C3AED" stroke-width="0.8" opacity="0.95"/>
-                  
-                                  <!-- Asa superior direita -->
-                                  <path d="M73,42 Q105,15 125,25 Q132,35 128,55 Q122,75 95,70 Q80,65 73,50 Z" fill="url(#rightUpperWing)" stroke="#7C3AED" stroke-width="0.8" opacity="0.95"/>
-                                  <!-- Asa inferior direita -->
-                                  <path d="M73,52 Q95,48 105,65 Q108,75 102,85 Q95,90 85,85 Q75,78 73,65 Z" fill="url(#rightLowerWing)" stroke="#7C3AED" stroke-width="0.8" opacity="0.95"/>
-                  
-                                  <!-- Nervuras -->
-                                  <path d="M67,42 L45,35 M67,42 L40,50 M67,42 L35,65" stroke="#8B5CF6" stroke-width="0.5" opacity="0.6"/>
-                                  <path d="M73,42 L95,35 M73,42 L100,50 M73,42 L105,65" stroke="#8B5CF6" stroke-width="0.5" opacity="0.6"/>
-                                  <path d="M67,52 L50,60 M67,52 L45,75" stroke="#8B5CF6" stroke-width="0.5" opacity="0.6"/>
-                                  <path d="M73,52 L90,60 M73,52 L95,75" stroke="#8B5CF6" stroke-width="0.5" opacity="0.6"/>
-                  
-                                  <!-- Ocelos maiores -->
-                                  <circle cx="35" cy="45" r="6" fill="url(#eyespot1)" opacity="0.8"/>
-                                  <circle cx="35" cy="45" r="3" fill="#1F2937" opacity="0.6"/>
-                                  <circle cx="35" cy="45" r="1.5" fill="#FFFFFF" opacity="0.9"/>
-                                  <circle cx="105" cy="45" r="6" fill="url(#eyespot2)" opacity="0.8"/>
-                                  <circle cx="105" cy="45" r="3" fill="#1F2937" opacity="0.6"/>
-                                  <circle cx="105" cy="45" r="1.5" fill="#FFFFFF" opacity="0.9"/>
-                  
-                                  <!-- Ocelos menores -->
-                                  <circle cx="45" cy="70" r="4" fill="url(#smallEyespot1)" opacity="0.7"/>
-                                  <circle cx="45" cy="70" r="2" fill="#374151" opacity="0.5"/>
-                                  <circle cx="45" cy="70" r="1" fill="#FFFFFF" opacity="0.8"/>
-                                  <circle cx="95" cy="70" r="4" fill="url(#smallEyespot2)" opacity="0.7"/>
-                                  <circle cx="95" cy="70" r="2" fill="#374151" opacity="0.5"/>
-                                  <circle cx="95" cy="70" r="1" fill="#FFFFFF" opacity="0.8"/>
-                  
-                                  <!-- Pontos de brilho -->
-                                  <circle cx="25" cy="35" r="2" fill="#DDD6FE" opacity="0.7"/>
-                                  <circle cx="30" cy="60" r="1.5" fill="#C4B5FD" opacity="0.8"/>
-                                  <circle cx="115" cy="35" r="2" fill="#DDD6FE" opacity="0.7"/>
-                                  <circle cx="110" cy="60" r="1.5" fill="#C4B5FD" opacity="0.8"/>
-                  
-                                  <!-- Gradientes -->
-                                  <defs>
-                                    <linearGradient id="headGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-                                      <stop offset="0%" stop-color="#4B5563"/><stop offset="100%" stop-color="#374151"/>
-                                    </linearGradient>
-                                    <linearGradient id="thoraxGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-                                      <stop offset="0%" stop-color="#6B7280"/><stop offset="50%" stop-color="#4B5563"/><stop offset="100%" stop-color="#374151"/>
-                                    </linearGradient>
-                                    <linearGradient id="abdomenGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-                                      <stop offset="0%" stop-color="#6B7280"/><stop offset="100%" stop-color="#4B5563"/>
-                                    </linearGradient>
-                                    <radialGradient id="leftUpperWing" cx="0.4" cy="0.3" r="0.8">
-                                      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
-                                      <stop offset="20%" stop-color="#FAF5FF" stop-opacity="0.9"/>
-                                      <stop offset="40%" stop-color="#F3E8FF" stop-opacity="0.85"/>
-                                      <stop offset="60%" stop-color="#E9D5FF" stop-opacity="0.8"/>
-                                      <stop offset="80%" stop-color="#C4B5FD" stop-opacity="0.75"/>
-                                      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.8"/>
-                                    </radialGradient>
-                                    <radialGradient id="leftLowerWing" cx="0.4" cy="0.3" r="0.8">
-                                      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0.9"/>
-                                      <stop offset="30%" stop-color="#F1F5F9" stop-opacity="0.85"/>
-                                      <stop offset="60%" stop-color="#DDD6FE" stop-opacity="0.8"/>
-                                      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.85"/>
-                                    </radialGradient>
-                                    <radialGradient id="rightUpperWing" cx="0.6" cy="0.3" r="0.8">
-                                      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
-                                      <stop offset="20%" stop-color="#FAF5FF" stop-opacity="0.9"/>
-                                      <stop offset="40%" stop-color="#F3E8FF" stop-opacity="0.85"/>
-                                      <stop offset="60%" stop-color="#E9D5FF" stop-opacity="0.8"/>
-                                      <stop offset="80%" stop-color="#C4B5FD" stop-opacity="0.75"/>
-                                      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.8"/>
-                                    </radialGradient>
-                                    <radialGradient id="rightLowerWing" cx="0.6" cy="0.3" r="0.8">
-                                      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0.9"/>
-                                      <stop offset="30%" stop-color="#F1F5F9" stop-opacity="0.85"/>
-                                      <stop offset="60%" stop-color="#DDD6FE" stop-opacity="0.8"/>
-                                      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.85"/>
-                                    </radialGradient>
-                                    <radialGradient id="eyespot1" cx="0.5" cy="0.5" r="0.8">
-                                      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.9"/>
-                                      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.7"/>
-                                      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.5"/>
-                                    </radialGradient>
-                                    <radialGradient id="eyespot2" cx="0.5" cy="0.5" r="0.8">
-                                      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.9"/>
-                                      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.7"/>
-                                      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.5"/>
-                                    </radialGradient>
-                                    <radialGradient id="smallEyespot1" cx="0.5" cy="0.5" r="0.8">
-                                      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.8"/>
-                                      <stop offset="70%" stop-color="#C4B5FD" stop-opacity="0.6"/>
-                                      <stop offset="100%" stop-color="#DDD6FE" stop-opacity="0.4"/>
-                                    </radialGradient>
-                                    <radialGradient id="smallEyespot2" cx="0.5" cy="0.5" r="0.8">
-                                      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.8"/>
-                                      <stop offset="70%" stop-color="#C4B5FD" stop-opacity="0.6"/>
-                                      <stop offset="100%" stop-color="#DDD6FE" stop-opacity="0.4"/>
-                                    </radialGradient>
-                                  </defs>
-                                </svg>
-                              </div>
-                              <span class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent"></span>
-                        </div>
-                        <span class="text-3xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Eu Sou Você</span>
-                    </div>
-                </div> 
-                
-                <div class="hidden md:flex items-center space-x-8">
-                    <button onclick="showPage('home')" class="nav-btn text-gray-700 hover:text-blue-600 px-3 py-2 font-medium transition-colors">🏠 Início</button>
-                    <button onclick="showPage('assessment')" class="nav-btn text-gray-700 hover:text-blue-600 px-3 py-2 font-medium transition-colors">📋 Avaliação</button>
-                    <button onclick="showPage('resources')" class="nav-btn text-gray-700 hover:text-blue-600 px-3 py-2 font-medium transition-colors">📚 Recursos</button>
-                    <button onclick="showPage('tools')" class="nav-btn text-gray-700 hover:text-blue-600 px-3 py-2 font-medium transition-colors">🛠️ Ferramentas</button>
-                </div>
-                <div class="cascade-container">
-                 <button id="mainCascadeBtn" class="cascade-main">🌈 + Opções</button>
-                 <div id="cascadeMenu" class="cascade-menu hidden">
-                
-                 <button onclick="showPage('about')" class="nav-btn text-gray-700 hover:text-blue-600 px-3 py-2 font-medium transition-colors">Sobre ℹ️</button>
-                <button onclick="showPage('podcasts')" class="block w-full text-left px-3 py-2 text-gray-700 hover:bg-blue-100 rounded">Podcasts 🎙️</button>
-                <button onclick="showPage('comunidade')" class="block w-full text-left px-3 py-2 text-gray-700 hover:bg-blue-100 rounded">Comunidade</button>
-                </div>
-                </div>
-                <div class="md:hidden">
-                    <button onclick="toggleMobileMenu()" class="text-gray-700 hover:text-blue-600">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-                        </svg>
-                    </button>
-                </div>
-                <!-- Menu mobile escondido -->
-                <div id="mobile-menu" class="hidden md:hidden bg-white/90 backdrop-blur-md shadow-lg">
-                   <div class="px-4 pt-4 pb-6 space-y-2">
-                   <button onclick="showPage('home')" class="block w-full text-left px-3 py-2 text-gray-700 hover:bg-blue-100 rounded">🏠 Início</button>
-                   <button onclick="showPage('assessment')" class="block w-full text-left px-3 py-2 text-gray-700 hover:bg-blue-100 rounded">📋 Avaliação</button>
-                   <button onclick="showPage('resources')" class="block w-full text-left px-3 py-2 text-gray-700 hover:bg-blue-100 rounded">📚 Recursos</button>
-                   <button onclick="showPage('tools')" class="block w-full text-left px-3 py-2 text-gray-700 hover:bg-blue-100 rounded">🛠️ Ferramentas</button>
-                   <button onclick="showPage('about')" class="block w-full text-left px-3 py-2 text-gray-700 hover:bg-blue-100 rounded">ℹ️ Sobre</button>
-                </div>
-                </div>
-  
-            </div>
-        </div>
-    </nav>
+    <button 
+    onclick="window.location.href='esv3.php'" 
+    class="mb-8 px-4 py-2 bg-transparent text-blue-600 hover:text-blue-800 font-medium flex items-center rounded transition-colors"
+>
+    ← Voltar ao início
+</button>
 </head>
 <body class="bg-gradient-to-br from-purple-50 to-indigo-100 min-h-full">
     
@@ -242,13 +80,14 @@
                     <div class="text-white text-6xl">🧠</div>
                 </div>
                 <div class="p-6">
-                    <h3 class="text-xl font-bold text-gray-800 mb-2">Psicologia Para Todos</h3>
-                    <p class="text-gray-600 mb-4">Dicas práticas de psicologia para ansiedade e saúde mental</p>
-                    <div class="flex items-center justify-between">
-                        <span class="text-sm text-gray-500">120+ episódios</span>
-                        <button class="play-button bg-blue-500 hover:bg-blue-600 text-white p-3 rounded-full" data-podcast="psicologia-todos">
-                            ▶️
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">PodPeople</h3>
+                    <p class="text-gray-600 mb-4">Onde a gente se encontra para ver e ouvir gente, gente que faz, gente que acontece, gente que inspira.💫</p>
+                <div class="flex items-center justify-between">
+                 <span class="text-sm text-gray-500">1+ episódios</span>
+                 <button class="play-button bg-blue-500 hover:bg-blue-600 text-white p-3 rounded-full" data-podcast="psicologia-todos">
+                 ▶️           
                         </button>
+                        
                     </div>
                 </div>
             </div>
@@ -417,6 +256,14 @@
         </div>
     </div>
 
+    <!-- Modal Overlay -->
+    <div id="modal-overlay" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50 p-4">
+        <div class="bg-white rounded-2xl shadow-2xl p-8 max-w-md mx-auto max-h-96 overflow-y-auto">
+            <div id="modal-content">
+                <!-- Modal content will be inserted here -->
+            </div>
+        </div>
+    </div>
     <script>
         // Elementos do DOM
         const categoryFilters = document.querySelectorAll('.category-filter');
@@ -574,7 +421,8 @@
                     
                     // Se for o primeiro podcast (Psicologia Para Todos), simular reprodução
                     if (podcastId === 'psicologia-todos') {
-                        simulatePodcastPlayback(podcastName, button);
+                       // simulatePodcastPlayback(podcastName, button);
+                       showModal("PodPeople","<iframe width='280' height='157' src='https://www.youtube.com/embed/nQV0j4bEAuY?si=6H56I9EaX7eoNvNG' title='YouTube video player' frameborder='0' allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share' referrerpolicy='strict-origin-when-cross-origin' allowfullscreen></iframe>");
                     } else if (podcastUrl) {
                         // Abrir podcast real em nova aba
                         window.open(podcastUrl, '_blank', 'noopener,noreferrer');
@@ -638,7 +486,25 @@
             button.removeEventListener('click', arguments.callee);
             button.addEventListener('click', pauseHandler);
         }
-
+        function showModal(title, content) {
+            codigo=`
+                <div class="text-center">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">${title}</h3>
+                    <p class="text-gray-600 mb-6">${content}</p>
+                    <button onclick="closeModal()" class="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-6 py-3 rounded-xl hover:from-blue-700 hover:to-purple-700 transition duration-300">
+                        ✨ Fechar
+                    </button>
+                </div>
+            `;
+            document.getElementById('modal-content').innerHTML = codigo;
+            document.getElementById('modal-overlay').classList.remove('hidden');
+            document.getElementById('modal-overlay').classList.add('flex');
+        }
+        
+        function closeModal() {
+            document.getElementById('modal-overlay').classList.add('hidden');
+            document.getElementById('modal-overlay').classList.remove('flex');
+        }
         // Função para mostrar notificações elegantes
         function showNotification(message, type = 'info') {
             // Remover notificação anterior se existir
@@ -694,6 +560,23 @@
         }
         }
     </script>
-<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98e1234c77d6f1db',t:'MTc2MDM4MjYzNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98e1234c77d6f1db',t:'MTc2MDM4MjYzNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+<!-- INÍCIO: VLibras Widget -->
+<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  
+  <!-- Script oficial do VLibras -->
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    // Inicializa o Widget apontando para a base do app VLibras
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+  <!-- FIM: VLibras Widget -->
+  
+</body>
 </html>
 
